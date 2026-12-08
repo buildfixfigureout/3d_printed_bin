@@ -1,7 +1,7 @@
-# Mjölnir Gavel
+# Compost Bin
 
-A Mjölnir-inspired resonant gavel by Mike Redler.
-CAD files, build notes, and experiments.
+A customizable 3D-printed bin with breakaway overhang supports.
+SolidWorks, STEP, and STL files, build notes, and experiments by Mike Redler.
 
 **Build it. Fix it. Figure it out.**
 
